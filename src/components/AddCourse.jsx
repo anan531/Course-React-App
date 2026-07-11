@@ -44,8 +44,8 @@ const AddCourse = () => {
 <input type="text" className="form-control" />
 
         </div>
-        <div className="col col-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-xxl-4">
-<button className="btn btn-light">INSERT</button>
+        <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
+<button className="btn btn-dark">INSERT</button>
 
         </div>
     </div>
