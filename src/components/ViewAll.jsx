@@ -1,5 +1,6 @@
 import axios from 'axios'
 import React, { useEffect, useState } from 'react'
+import Navigation from './Navigation'
 
 const ViewAll = () => {
 
@@ -25,6 +26,7 @@ useEffect(
 
   return (
     <div>
+        <Navigation/>
 <h1 align="center">View Courses</h1>
 <div className="container">
     <div className="row g-3">

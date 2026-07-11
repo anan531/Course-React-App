@@ -1,9 +1,10 @@
 import React from 'react'
+import Navigation from './Navigation'
 
 const AddCourse = () => {
   return (
     <div>
-
+<Navigation/>
 <h1>Add Course</h1>
 <div className="container">
     <div className="row g-3">
