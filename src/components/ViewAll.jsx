@@ -42,7 +42,7 @@ useEffect(
 
 
                 
-        <div className="col col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
+        <div className="col col-12 col-sm-6 col-md-6 col-lg-4 col-xl-4 col-xxl-4">
 
 <div className="card">
   <div className="card-body">
